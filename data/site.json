@@ -1,0 +1,33 @@
+{
+  "className": "7C MASEMBA",
+  "school": "MTsN 9 Bantul",
+  "homeroomTeacher": "Tyan Kurniansyah",
+  "studentCount": 32,
+  "adminEmail": "admincentral@cssupport.my.id",
+  "financeUrl": "https://financeclassviic.ai.studio/",
+  "whatsappUrl": "https://wa.me/message/PDAMCYPN7QJFN1",
+  "social": [
+    {
+      "name": "Instagram 7C",
+      "handle": "@7c_masemba",
+      "url": "https://www.instagram.com/7c_masemba?hvrq=cnVoM2JuejduanRx"
+    },
+    {
+      "name": "TikTok MASEMBA",
+      "handle": "@viicmasemba.biz.id",
+      "url": "https://www.tiktok.com/@viicmasemba.biz.id?_r=1&_t=ZS-9CbjSsLq9Aq"
+    },
+    {
+      "name": "Instagram MASEMBA",
+      "handle": "@viic_masemba",
+      "url": "https://www.instagram.com/viic_masemba?hvrq=cnVoM2JuejduanRx"
+    }
+  ],
+  "announcements": [
+    {
+      "title": "Selamat datang di portal 7C MASEMBA",
+      "body": "Pusat informasi dan akses digital kelas.",
+      "date": "2026-12-28"
+    }
+  ]
+}
